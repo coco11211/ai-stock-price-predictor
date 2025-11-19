@@ -1,0 +1,32 @@
+{
+  "app": {
+    "name": "AI Stock Price Predictor",
+    "version": "1.0.0",
+    "theme": "dark"
+  },
+  "model": {
+    "sequence_length": 60,
+    "prediction_days": 30,
+    "lstm_units": [128, 64, 32],
+    "dropout_rate": 0.2,
+    "epochs": 50,
+    "batch_size": 32,
+    "validation_split": 0.2
+  },
+  "data": {
+    "default_period": "2y",
+    "train_test_split": 0.8,
+    "features": ["Close", "Volume", "High", "Low", "Open"]
+  },
+  "ui": {
+    "window_width": 1400,
+    "window_height": 900,
+    "chart_height": 400,
+    "update_interval": 60000
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file": "logs/app.log"
+  }
+}
